@@ -17,4 +17,12 @@ Install the following packages:
 install.packages(c("BiocManager", "tidyverse", "patchwork"))
 BiocManager::install(c("limma", "edgeR", "org.Hs.eg.db"))
 
+**list of packages to install:**
+
+library(DESeq2)
+library(org.Hs.eg.db)
+library(tidyverse)
+library (limma)
+library(edgeR)
+
 The exact package versions used are printed by sessionInfo() in the last cell of the notebook as well
